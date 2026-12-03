@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: light dark; font: 15px -apple-system, system-ui, sans-serif; }
+  body { margin: 0; padding: 12px; min-width: 320px; }
+  header { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+  #site { flex: 1; font-weight: 600; overflow-wrap: anywhere; }
+  button { font: inherit; padding: 8px 12px; min-height: 44px; border-radius: 8px; border: 1px solid #8886; background: none; color: inherit; }
+  .del { color: #d70015; }
+  li { list-style: none; border-top: 1px solid #8884; padding: 8px 0; }
+  ul { padding: 0; margin: 0; }
+  .name { font-weight: 600; overflow-wrap: anywhere; }
+  .val { font-family: ui-monospace, monospace; font-size: 13px; overflow-wrap: anywhere; margin: 4px 0; }
+  .meta { font-size: 12px; opacity: .7; }
+  .row { display: flex; justify-content: space-between; gap: 8px; align-items: start; }
+</style>
+</head>
+<body>
+  <header><span id="site">…</span><button id="copy">Copia JSON</button></header>
+  <p id="msg"></p>
+  <ul id="list"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
