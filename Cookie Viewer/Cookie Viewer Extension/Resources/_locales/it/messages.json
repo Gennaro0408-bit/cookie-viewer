@@ -1,0 +1,12 @@
+{
+  "extName": { "message": "Cookie Viewer" },
+  "extDescription": { "message": "Mostra, copia ed elimina i cookie del sito aperto." },
+  "copyJson": { "message": "Copia JSON" },
+  "openSite": { "message": "Apri un sito web per vedere i cookie." },
+  "count": { "message": "$1 cookie", "placeholders": { "n": { "content": "$1" } } },
+  "copied": { "message": "Copiato negli appunti." },
+  "delete": { "message": "Elimina" },
+  "expires": { "message": "scade $1", "placeholders": { "d": { "content": "$1" } } },
+  "session": { "message": "sessione" },
+  "error": { "message": "Errore: $1 — concedi il permesso al sito nelle impostazioni dell'estensione.", "placeholders": { "e": { "content": "$1" } } }
+}

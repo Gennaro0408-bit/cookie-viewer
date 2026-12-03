@@ -1,0 +1,12 @@
+{
+  "extName": { "message": "Cookie Viewer" },
+  "extDescription": { "message": "View, copy and delete the cookies of the open site." },
+  "copyJson": { "message": "Copy JSON" },
+  "openSite": { "message": "Open a website to see its cookies." },
+  "count": { "message": "$1 cookies", "placeholders": { "n": { "content": "$1" } } },
+  "copied": { "message": "Copied to clipboard." },
+  "delete": { "message": "Delete" },
+  "expires": { "message": "expires $1", "placeholders": { "d": { "content": "$1" } } },
+  "session": { "message": "session" },
+  "error": { "message": "Error: $1 — allow this site in the extension's settings.", "placeholders": { "e": { "content": "$1" } } }
+}

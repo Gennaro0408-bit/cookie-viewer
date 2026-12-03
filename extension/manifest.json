@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Cookie Viewer",
+  "name": "__MSG_extName__",
   "version": "1.0",
-  "description": "Mostra, copia ed elimina i cookie del sito aperto.",
+  "description": "__MSG_extDescription__",
   "permissions": [
     "cookies",
     "activeTab",
@@ -13,7 +13,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Cookie Viewer",
+    "default_title": "__MSG_extName__",
     "default_icon": {
       "48": "images/icon-48.png",
       "96": "images/icon-96.png",
@@ -28,5 +28,6 @@
     "128": "images/icon-128.png",
     "256": "images/icon-256.png",
     "512": "images/icon-512.png"
-  }
+  },
+  "default_locale": "en"
 }
