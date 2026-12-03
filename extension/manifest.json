@@ -3,7 +3,30 @@
   "name": "Cookie Viewer",
   "version": "1.0",
   "description": "Mostra, copia ed elimina i cookie del sito aperto.",
-  "permissions": ["cookies", "activeTab", "tabs"],
-  "host_permissions": ["<all_urls>"],
-  "action": { "default_popup": "popup.html", "default_title": "Cookie Viewer" }
+  "permissions": [
+    "cookies",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Cookie Viewer",
+    "default_icon": {
+      "48": "images/icon-48.png",
+      "96": "images/icon-96.png",
+      "128": "images/icon-128.png",
+      "256": "images/icon-256.png",
+      "512": "images/icon-512.png"
+    }
+  },
+  "icons": {
+    "48": "images/icon-48.png",
+    "96": "images/icon-96.png",
+    "128": "images/icon-128.png",
+    "256": "images/icon-256.png",
+    "512": "images/icon-512.png"
+  }
 }

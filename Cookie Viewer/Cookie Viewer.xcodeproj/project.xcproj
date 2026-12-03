@@ -76,6 +76,7 @@
             { "path": "Resources/popup.js", "target-membership": [ "Cookie Viewer Extension/resources" ] },
             { "path": "Resources/popup.html", "target-membership": [ "Cookie Viewer Extension/resources" ] },
             { "path": "Resources/manifest.json", "target-membership": [ "Cookie Viewer Extension/resources" ] },
+            { "path": "Resources/images", "type": "folder", "target-membership": [ "Cookie Viewer Extension/resources" ] },
           ],
         },
         { "path": "SafariWebExtensionHandler.swift", "target-membership": [ "Cookie Viewer Extension/compile-sources" ] },
